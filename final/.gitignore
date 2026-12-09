@@ -1,0 +1,9 @@
+.env
+fastagent.secrets.yaml
+.venv/
+__pycache__/
+*.pyc
+logs/*
+!logs/.gitkeep
+reports/
+fastagent.jsonl

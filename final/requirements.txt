@@ -1,0 +1,4 @@
+fast-agent-mcp
+fastmcp
+requests
+python-dotenv

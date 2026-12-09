@@ -1,0 +1,59 @@
+Nov 27 02:00:06 kali-vm sshd-session[4101]: Invalid user admin from 203.0.113.45 port 55875
+Nov 27 02:00:06 kali-vm sshd-session[4101]: Failed password for invalid user admin from 203.0.113.45 port 55875 ssh2
+Nov 27 02:00:07 kali-vm sshd-session[4102]: Failed password for root from 203.0.113.45 port 36168 ssh2
+Nov 27 02:00:13 kali-vm sshd-session[4103]: Invalid user test from 203.0.113.45 port 33801
+Nov 27 02:00:13 kali-vm sshd-session[4103]: Failed password for invalid user test from 203.0.113.45 port 33801 ssh2
+Nov 27 02:00:22 kali-vm sshd-session[4104]: Invalid user admin from 203.0.113.45 port 32457
+Nov 27 02:00:22 kali-vm sshd-session[4104]: Failed password for invalid user admin from 203.0.113.45 port 32457 ssh2
+Nov 27 02:00:24 kali-vm sshd-session[4105]: Invalid user oracle from 203.0.113.45 port 57405
+Nov 27 02:00:24 kali-vm sshd-session[4105]: Failed password for invalid user oracle from 203.0.113.45 port 57405 ssh2
+Nov 27 02:00:26 kali-vm sshd-session[4106]: Invalid user admin from 203.0.113.45 port 35944
+Nov 27 02:00:26 kali-vm sshd-session[4106]: Failed password for invalid user admin from 203.0.113.45 port 35944 ssh2
+Nov 27 02:00:35 kali-vm sshd-session[4107]: Invalid user oracle from 203.0.113.45 port 33873
+Nov 27 02:00:35 kali-vm sshd-session[4107]: Failed password for invalid user oracle from 203.0.113.45 port 33873 ssh2
+Nov 27 02:00:37 kali-vm sshd-session[4108]: Invalid user admin from 203.0.113.45 port 34054
+Nov 27 02:00:37 kali-vm sshd-session[4108]: Failed password for invalid user admin from 203.0.113.45 port 34054 ssh2
+Nov 27 02:00:44 kali-vm sshd-session[4109]: Failed password for root from 203.0.113.45 port 44488 ssh2
+Nov 27 02:00:45 kali-vm sshd-session[4110]: Invalid user test from 203.0.113.45 port 38727
+Nov 27 02:00:45 kali-vm sshd-session[4110]: Failed password for invalid user test from 203.0.113.45 port 38727 ssh2
+Nov 27 02:00:50 kali-vm sshd-session[4111]: Invalid user oracle from 203.0.113.45 port 39453
+Nov 27 02:00:50 kali-vm sshd-session[4111]: Failed password for invalid user oracle from 203.0.113.45 port 39453 ssh2
+Nov 27 02:00:59 kali-vm sshd-session[4112]: Failed password for root from 203.0.113.45 port 50216 ssh2
+Nov 27 02:01:08 kali-vm sshd-session[4113]: Invalid user postgres from 203.0.113.45 port 41844
+Nov 27 02:01:08 kali-vm sshd-session[4113]: Failed password for invalid user postgres from 203.0.113.45 port 41844 ssh2
+Nov 27 02:01:10 kali-vm sshd-session[4114]: Invalid user test from 203.0.113.45 port 42312
+Nov 27 02:01:10 kali-vm sshd-session[4114]: Failed password for invalid user test from 203.0.113.45 port 42312 ssh2
+Nov 27 02:01:16 kali-vm sshd-session[4115]: Failed password for root from 203.0.113.45 port 34114 ssh2
+Nov 27 02:01:17 kali-vm sshd-session[4116]: Invalid user test from 203.0.113.45 port 43497
+Nov 27 02:01:17 kali-vm sshd-session[4116]: Failed password for invalid user test from 203.0.113.45 port 43497 ssh2
+Nov 27 02:01:25 kali-vm sshd-session[4117]: Invalid user postgres from 203.0.113.45 port 64846
+Nov 27 02:01:25 kali-vm sshd-session[4117]: Failed password for invalid user postgres from 203.0.113.45 port 64846 ssh2
+Nov 27 02:01:32 kali-vm sshd-session[4118]: Invalid user ubuntu from 203.0.113.45 port 60513
+Nov 27 02:01:32 kali-vm sshd-session[4118]: Failed password for invalid user ubuntu from 203.0.113.45 port 60513 ssh2
+Nov 27 02:01:40 kali-vm sshd-session[4119]: Invalid user pi from 198.51.100.23 port 49645
+Nov 27 02:01:40 kali-vm sshd-session[4119]: Failed password for invalid user pi from 198.51.100.23 port 49645 ssh2
+Nov 27 02:01:44 kali-vm sshd-session[4120]: Failed password for root from 198.51.100.23 port 45997 ssh2
+Nov 27 02:01:46 kali-vm sshd-session[4121]: Invalid user user from 198.51.100.23 port 49677
+Nov 27 02:01:46 kali-vm sshd-session[4121]: Failed password for invalid user user from 198.51.100.23 port 49677 ssh2
+Nov 27 02:01:55 kali-vm sshd-session[4122]: Invalid user pi from 198.51.100.23 port 52510
+Nov 27 02:01:55 kali-vm sshd-session[4122]: Failed password for invalid user pi from 198.51.100.23 port 52510 ssh2
+Nov 27 02:02:03 kali-vm sshd-session[4123]: Invalid user pi from 198.51.100.23 port 34797
+Nov 27 02:02:03 kali-vm sshd-session[4123]: Failed password for invalid user pi from 198.51.100.23 port 34797 ssh2
+Nov 27 02:02:05 kali-vm sshd-session[4124]: Invalid user user from 198.51.100.23 port 57402
+Nov 27 02:02:05 kali-vm sshd-session[4124]: Failed password for invalid user user from 198.51.100.23 port 57402 ssh2
+Nov 27 02:02:08 kali-vm sshd-session[4125]: Invalid user pi from 198.51.100.23 port 39960
+Nov 27 02:02:08 kali-vm sshd-session[4125]: Failed password for invalid user pi from 198.51.100.23 port 39960 ssh2
+Nov 27 02:02:16 kali-vm sshd-session[4126]: Invalid user pi from 198.51.100.23 port 32569
+Nov 27 02:02:16 kali-vm sshd-session[4126]: Failed password for invalid user pi from 198.51.100.23 port 32569 ssh2
+Nov 27 02:02:18 kali-vm sshd-session[4127]: Invalid user user from 198.51.100.23 port 50561
+Nov 27 02:02:18 kali-vm sshd-session[4127]: Failed password for invalid user user from 198.51.100.23 port 50561 ssh2
+Nov 27 02:02:24 kali-vm sshd-session[4128]: Invalid user deploy from 192.0.2.77 port 62550
+Nov 27 02:02:24 kali-vm sshd-session[4128]: Failed password for invalid user deploy from 192.0.2.77 port 62550 ssh2
+Nov 27 02:02:32 kali-vm sshd-session[4129]: Invalid user git from 192.0.2.77 port 36133
+Nov 27 02:02:32 kali-vm sshd-session[4129]: Failed password for invalid user git from 192.0.2.77 port 36133 ssh2
+Nov 27 02:02:37 kali-vm sshd-session[4130]: Invalid user deploy from 192.0.2.77 port 34259
+Nov 27 02:02:37 kali-vm sshd-session[4130]: Failed password for invalid user deploy from 192.0.2.77 port 34259 ssh2
+Nov 27 03:01:05 kali-vm sshd-session[5001]: Connection closed by authenticating user root 198.51.100.23 port 51234 [preauth]
+Nov 27 08:15:02 kali-vm sshd-session[5100]: Accepted publickey for tkates2020 from 10.128.0.5 port 50522 ssh2: ED25519 SHA256:abc
+Nov 27 09:02:44 kali-vm sshd-session[5120]: Accepted password for deploy from 192.0.2.77 port 40112 ssh2
+Nov 27 09:03:00 kali-vm sshd-session[5121]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by deploy(uid=0)
