@@ -68,6 +68,12 @@ def allowed_log_dirs() -> list[Path]:
         directory = expected_directory.resolve()
         if directory == expected_directory and directory.is_dir():
             directories.append(directory)
+    extra = os.getenv("THREATLENS_LOG_DIRS", "")
+    directories.extend(
+        Path(extra_path).resolve()
+        for extra_path in extra.split(os.pathsep)
+        if extra_path.strip()
+    )
     return directories
 
 
