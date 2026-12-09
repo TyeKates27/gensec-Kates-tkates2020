@@ -1,0 +1,21 @@
+# fast-agent configuration for ThreatLens.
+# GOOGLE_API_KEY is read from the environment; threat-intel keys are loaded from final/.env.
+
+default_model: google.gemini-3-flash-preview
+
+logger:
+  progress_display: true
+  show_chat: true
+  show_tools: true
+
+mcp:
+  servers:
+    log_analyzer:
+      command: "uv"
+      args: ["run", "log_analyzer_server.py"]
+    threat_intel:
+      command: "uv"
+      args: ["run", "threat_intel_server.py"]
+    responder:
+      command: "uv"
+      args: ["run", "responder_server.py"]
